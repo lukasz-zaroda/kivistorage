@@ -1,0 +1,9 @@
+/.idea/
+/*.iml
+/.todo
+/yarn.lock
+/node_modules/
+/dist/
+/coverage/
+/local/
+/.junie/
